@@ -1,0 +1,13 @@
+CSS
+/* style.css */
+h1 { color: blue; }
+
+
+Abre index.html y enlaza el nuevo CSS:
+HTML
+<head>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Versión 2: ¡Hola GIT!</h1>
+</body>
